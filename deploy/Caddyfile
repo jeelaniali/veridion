@@ -1,0 +1,19 @@
+# Optional HTTPS front for Veridion (compose profile "https").
+# Browsers only allow camera access (getUserMedia) on HTTPS or localhost, so this is what lets
+# a phone/laptop on the LAN do a live capture. Certificates come from Caddy's own internal CA:
+# nothing is requested from the internet. See deploy/README.md for trusting the root cert.
+{
+	local_certs
+	skip_install_trust
+	# Used when the client sends no SNI (i.e. you browse to a bare IP like https://192.168.1.50).
+	default_sni {$VERIDION_DEFAULT_SNI:localhost}
+}
+
+{$VERIDION_HOSTS:localhost} {
+	tls internal
+	encode gzip
+	request_body {
+		max_size 26MB
+	}
+	reverse_proxy veridion:8000
+}

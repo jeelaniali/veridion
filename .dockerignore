@@ -1,0 +1,29 @@
+# Keep the build context small: the Dockerfile only needs backend/ and frontend/ sources.
+.git
+.gitignore
+.dockerignore
+.env
+.env.*
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+
+# local environments and build outputs (rebuilt inside the image)
+backend/.venv
+frontend/node_modules
+frontend/dist
+
+# runtime data: DB lives in a named volume, datasets are bind-mounted
+data
+backend/data
+backend/tests
+
+# not needed in the image
+docs
+deploy
+*.md
+docker-compose*.yml
+Dockerfile
+backend/run.bat
+backend/run.sh

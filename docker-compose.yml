@@ -1,0 +1,100 @@
+# Veridion deployment. See deploy/README.md.
+#   docker compose up -d --build                      # app only (template explanations)
+#   docker compose --profile llm up -d                # + local Gemma via Ollama
+#   docker compose --profile https up -d              # + Caddy HTTPS (camera from other machines)
+# Settings come from .env (copy deploy/.env.example to .env).
+name: veridion
+
+services:
+  veridion:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: veridion:latest
+    restart: unless-stopped
+    ports:
+      - "${VERIDION_PORT:-8000}:8000"
+    # Admin credentials and any other VERIDION_* overrides are passed through from .env.
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      VERIDION_DB: /app/backend/data/veridion.db
+      VERIDION_DATA: /app/data/datasets
+      VERIDION_OLLAMA_URL: ${VERIDION_OLLAMA_URL:-http://ollama:11434}
+      VERIDION_LLM_MODEL: ${VERIDION_LLM_MODEL:-gemma3:1b}
+      VERIDION_LLM_TIMEOUT: ${VERIDION_LLM_TIMEOUT:-45}
+    volumes:
+      - veridion-data:/app/backend/data
+      # Dataset Lab (optional). An empty/missing folder just shows the datasets as unavailable.
+      - ${VERIDION_DATASETS_DIR:-./data/datasets}:/app/data/datasets:ro
+    extra_hosts:
+      # lets VERIDION_OLLAMA_URL=http://host.docker.internal:11434 reach an Ollama on the host (Linux too)
+      - "host.docker.internal:host-gateway"
+    deploy:
+      resources:
+        limits:
+          memory: ${VERIDION_MEM_LIMIT:-3g}
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }
+
+  # ------------------------------------------------------------------ optional: local LLM
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    restart: unless-stopped
+    volumes:
+      - ollama-models:/root/.ollama
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    # Not published to the host; veridion reaches it as http://ollama:11434 on the compose network.
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          memory: ${OLLAMA_MEM_LIMIT:-6g}
+
+  # One-shot: pulls the model into the ollama-models volume, then exits (a no-op if already present).
+  ollama-pull:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["ollama", "pull", "${VERIDION_LLM_MODEL:-gemma3:1b}"]
+    restart: "no"
+
+  # ------------------------------------------------------------------ optional: HTTPS
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on:
+      - veridion
+    ports:
+      - "${HTTPS_PORT:-443}:443"
+    environment:
+      # Comma-separated names/IPs the cert should cover, e.g. "localhost, 192.168.1.50, lab-pc"
+      VERIDION_HOSTS: ${VERIDION_HOSTS:-localhost}
+      # Cert to serve when a client browses to a bare IP (no SNI), e.g. 192.168.1.50
+      VERIDION_DEFAULT_SNI: ${VERIDION_DEFAULT_SNI:-localhost}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  veridion-data:
+  ollama-models:
+  caddy-data:
+  caddy-config:

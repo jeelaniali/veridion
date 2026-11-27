@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T19:36:28.901596+00:00",
+  "title": "Design System: Veridion",
+  "extensions": {
+    "colorMeta": {
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Intaglio Ink",
+        "canonical": "#0a0f12",
+        "tonalRamp": [
+          "#20282d",
+          "#33434d",
+          "#466172",
+          "#578099",
+          "#789bb0",
+          "#a1b7c4",
+          "#c9d3da",
+          "#f0f3f4"
+        ]
+      },
+      "night-plane": {
+        "role": "neutral",
+        "displayName": "Night Plane",
+        "canonical": "#111a1e",
+        "tonalRamp": [
+          "#20292d",
+          "#33454d",
+          "#466471",
+          "#588498",
+          "#799eaf",
+          "#a2b9c3",
+          "#c9d4d9",
+          "#f0f3f4"
+        ]
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#22313a",
+        "tonalRamp": [
+          "#20282c",
+          "#34434c",
+          "#486170",
+          "#5a7f96",
+          "#7a9aad",
+          "#a3b6c2",
+          "#c9d3d9",
+          "#f1f3f4"
+        ]
+      },
+      "night-line-soft": {
+        "role": "neutral",
+        "displayName": "Night Hairline Soft",
+        "canonical": "#1a262c",
+        "tonalRamp": [
+          "#20282c",
+          "#34444c",
+          "#486270",
+          "#5a8296",
+          "#7b9cad",
+          "#a3b8c2",
+          "#c9d4d9",
+          "#f1f3f4"
+        ]
+      },
+      "night-line-strong": {
+        "role": "neutral",
+        "displayName": "Night Hairline Strong",
+        "canonical": "#33454e",
+        "tonalRamp": [
+          "#21282b",
+          "#364349",
+          "#4c616c",
+          "#608090",
+          "#7f9ba8",
+          "#a6b7bf",
+          "#cbd3d7",
+          "#f1f3f4"
+        ]
+      },
+      "night-text": {
+        "role": "neutral",
+        "displayName": "Night Text",
+        "canonical": "#eef3f1",
+        "tonalRamp": [
+          "#222a27",
+          "#384841",
+          "#4e695e",
+          "#648c7c",
+          "#83a597",
+          "#a8bdb5",
+          "#ccd6d2",
+          "#f1f3f2"
+        ]
+      },
+      "night-text-2": {
+        "role": "neutral",
+        "displayName": "Night Lead",
+        "canonical": "#c4cfcb",
+        "tonalRamp": [
+          "#242927",
+          "#3b4541",
+          "#54645e",
+          "#6c847b",
+          "#8a9e97",
+          "#acb9b4",
+          "#ced4d2",
+          "#f2f3f2"
+        ]
+      },
+      "night-muted": {
+        "role": "neutral",
+        "displayName": "Night Muted",
+        "canonical": "#94a29e",
+        "tonalRamp": [
+          "#252827",
+          "#3d4341",
+          "#56615e",
+          "#70807b",
+          "#8d9b97",
+          "#aeb7b4",
+          "#cfd3d2",
+          "#f2f3f2"
+        ]
+      },
+      "jade": {
+        "role": "primary",
+        "displayName": "Security-Thread Jade",
+        "canonical": "#38cc9c",
+        "tonalRamp": [
+          "#17362c",
+          "#215e4a",
+          "#288f6e",
+          "#2bc593",
+          "#53d5aa",
+          "#8bdac0",
+          "#bde5d8",
+          "#eef7f4"
+        ]
+      },
+      "jade-hover": {
+        "role": "primary",
+        "displayName": "Jade Lift",
+        "canonical": "#6be4bc",
+        "tonalRamp": [
+          "#16372c",
+          "#20604b",
+          "#26916e",
+          "#28c893",
+          "#50d7ab",
+          "#89dcc0",
+          "#bde6d8",
+          "#eef7f4"
+        ]
+      },
+      "jade-ink": {
+        "role": "primary",
+        "displayName": "Jade Ink",
+        "canonical": "#03150e",
+        "tonalRamp": [
+          "#15382a",
+          "#1d6247",
+          "#229669",
+          "#21cf8b",
+          "#4bdda4",
+          "#86dfbc",
+          "#bbe7d6",
+          "#edf7f3"
+        ]
+      },
+      "jade-link": {
+        "role": "primary",
+        "displayName": "Pale Jade Link",
+        "canonical": "#7fe3c0",
+        "tonalRamp": [
+          "#17352b",
+          "#225d49",
+          "#2a8e6b",
+          "#2ec28e",
+          "#55d3a7",
+          "#8cd9be",
+          "#bee4d7",
+          "#eef6f3"
+        ]
+      },
+      "thread-teal": {
+        "role": "primary",
+        "displayName": "Thread Teal",
+        "canonical": "#49b8e6",
+        "tonalRamp": [
+          "#142e38",
+          "#1d4e63",
+          "#217497",
+          "#209cd0",
+          "#4ab3de",
+          "#85c5e0",
+          "#bbdae8",
+          "#edf4f7"
+        ]
+      },
+      "night-retry": {
+        "role": "tertiary",
+        "displayName": "Night Re-capture Periwinkle",
+        "canonical": "#a8bcff",
+        "tonalRamp": [
+          "#0f1a3e",
+          "#12276e",
+          "#0e32a9",
+          "#0439ec",
+          "#325ff6",
+          "#7792ee",
+          "#b3c1ef",
+          "#eceff9"
+        ]
+      },
+      "night-review": {
+        "role": "tertiary",
+        "displayName": "Night Live-Call Amber",
+        "canonical": "#f3bd73",
+        "tonalRamp": [
+          "#3a2912",
+          "#674619",
+          "#9d661a",
+          "#d98716",
+          "#e6a142",
+          "#e5ba80",
+          "#ead5b8",
+          "#f8f3ed"
+        ]
+      },
+      "night-reject": {
+        "role": "tertiary",
+        "displayName": "Night Coral",
+        "canonical": "#ff8f80",
+        "tonalRamp": [
+          "#3e140f",
+          "#6e1c12",
+          "#a9200e",
+          "#ec1f04",
+          "#f64932",
+          "#ee8577",
+          "#efbab3",
+          "#f9edec"
+        ]
+      },
+      "console-page": {
+        "role": "neutral",
+        "displayName": "Console Paper",
+        "canonical": "#f3f5f5",
+        "tonalRamp": [
+          "#242828",
+          "#3c4444",
+          "#556363",
+          "#6d8282",
+          "#8b9d9d",
+          "#adb8b8",
+          "#ced4d4",
+          "#f2f3f3"
+        ]
+      },
+      "console-panel": {
+        "role": "neutral",
+        "displayName": "Console Panel White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#787878",
+          "#949494",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      },
+      "console-ink": {
+        "role": "neutral",
+        "displayName": "Console Ink",
+        "canonical": "#121719",
+        "tonalRamp": [
+          "#22282a",
+          "#384347",
+          "#4f6168",
+          "#65808b",
+          "#849ba4",
+          "#a9b7bc",
+          "#ccd3d6",
+          "#f1f3f3"
+        ]
+      },
+      "console-ink-2": {
+        "role": "neutral",
+        "displayName": "Console Ink Secondary",
+        "canonical": "#47514f",
+        "tonalRamp": [
+          "#252827",
+          "#3d4342",
+          "#57615f",
+          "#707f7c",
+          "#8d9a98",
+          "#afb6b5",
+          "#cfd3d2",
+          "#f2f3f3"
+        ]
+      },
+      "console-muted": {
+        "role": "neutral",
+        "displayName": "Console Muted",
+        "canonical": "#5a6563",
+        "tonalRamp": [
+          "#252827",
+          "#3d4241",
+          "#57605f",
+          "#717f7c",
+          "#8e9a97",
+          "#afb6b5",
+          "#cfd3d2",
+          "#f2f3f2"
+        ]
+      },
+      "console-line": {
+        "role": "neutral",
+        "displayName": "Console Line",
+        "canonical": "#dfe4e4",
+        "tonalRamp": [
+          "#242828",
+          "#3c4444",
+          "#556262",
+          "#6e8282",
+          "#8c9c9c",
+          "#adb8b8",
+          "#cfd4d4",
+          "#f2f3f3"
+        ]
+      },
+      "console-line-soft": {
+        "role": "neutral",
+        "displayName": "Console Line Soft",
+        "canonical": "#ebefef",
+        "tonalRamp": [
+          "#242929",
+          "#3b4545",
+          "#536464",
+          "#6b8585",
+          "#899f9f",
+          "#acb9b9",
+          "#ced4d4",
+          "#f2f3f3"
+        ]
+      },
+      "console-control-line": {
+        "role": "neutral",
+        "displayName": "Control Line",
+        "canonical": "#cdd5d4",
+        "tonalRamp": [
+          "#242828",
+          "#3c4443",
+          "#556361",
+          "#6e827f",
+          "#8b9c9a",
+          "#adb8b6",
+          "#cfd4d3",
+          "#f2f3f3"
+        ]
+      },
+      "indigo": {
+        "role": "secondary",
+        "displayName": "Console Indigo",
+        "canonical": "#2f3fd0",
+        "tonalRamp": [
+          "#171a35",
+          "#23285d",
+          "#2b358d",
+          "#2f3dc1",
+          "#5662d2",
+          "#8d94d8",
+          "#bec2e4",
+          "#eeeff6"
+        ]
+      },
+      "indigo-hover": {
+        "role": "secondary",
+        "displayName": "Indigo Deep",
+        "canonical": "#1f2b9e",
+        "tonalRamp": [
+          "#161936",
+          "#21275f",
+          "#283190",
+          "#2a39c6",
+          "#525fd6",
+          "#8a92db",
+          "#bdc1e5",
+          "#eeeff7"
+        ]
+      },
+      "indigo-tint": {
+        "role": "secondary",
+        "displayName": "Indigo Tint",
+        "canonical": "#eceffd",
+        "tonalRamp": [
+          "#131a39",
+          "#1a2865",
+          "#1d339b",
+          "#1a3bd6",
+          "#4561e3",
+          "#8293e3",
+          "#b9c2e9",
+          "#edeff7"
+        ]
+      },
+      "reject": {
+        "role": "tertiary",
+        "displayName": "Reject Red",
+        "canonical": "#c4291c",
+        "tonalRamp": [
+          "#381715",
+          "#62221d",
+          "#962b22",
+          "#cf2e21",
+          "#dd564b",
+          "#df8d86",
+          "#e7bebb",
+          "#f7eeed"
+        ]
+      },
+      "reject-tint": {
+        "role": "tertiary",
+        "displayName": "Reject Tint",
+        "canonical": "#fbe9e7",
+        "tonalRamp": [
+          "#371915",
+          "#61251f",
+          "#932f24",
+          "#cb3625",
+          "#da5c4e",
+          "#dd9088",
+          "#e6c0bc",
+          "#f7efee"
+        ]
+      },
+      "review": {
+        "role": "tertiary",
+        "displayName": "Live-Call Amber",
+        "canonical": "#a35400",
+        "tonalRamp": [
+          "#3e270f",
+          "#6e4112",
+          "#a95e0e",
+          "#ec7b04",
+          "#f69732",
+          "#eeb477",
+          "#efd2b3",
+          "#f9f2ec"
+        ]
+      },
+      "review-tint": {
+        "role": "tertiary",
+        "displayName": "Live-Call Tint",
+        "canonical": "#fdf0e1",
+        "tonalRamp": [
+          "#3b2812",
+          "#684317",
+          "#a06118",
+          "#dd7f12",
+          "#e99a3e",
+          "#e7b67e",
+          "#ebd3b7",
+          "#f8f3ed"
+        ]
+      },
+      "pass": {
+        "role": "tertiary",
+        "displayName": "Approve Green",
+        "canonical": "#1d7a46",
+        "tonalRamp": [
+          "#183525",
+          "#235c3c",
+          "#2c8c56",
+          "#30bf6f",
+          "#58d08d",
+          "#8ed7ae",
+          "#bfe3cf",
+          "#eef6f2"
+        ]
+      },
+      "pass-tint": {
+        "role": "tertiary",
+        "displayName": "Approve Tint",
+        "canonical": "#e6f3ec",
+        "tonalRamp": [
+          "#1e2f26",
+          "#30503f",
+          "#41775a",
+          "#4fa175",
+          "#72b691",
+          "#9ec7b1",
+          "#c7dcd0",
+          "#f0f5f2"
+        ]
+      },
+      "jade-tint": {
+        "role": "primary",
+        "displayName": "Jade Tint",
+        "canonical": "rgba(67, 217, 168, 0.12)",
+        "tonalRamp": [
+          "#17362c",
+          "#215e4a",
+          "#288f6e",
+          "#2bc593",
+          "#53d5aa",
+          "#8bdac0",
+          "#bde5d8",
+          "#eef7f4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Applicant step heading."
+      },
+      "stage-headline": {
+        "displayName": "Stage Headline",
+        "purpose": "Live-check instruction, centred, max 22ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Console page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Console panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Console text."
+      },
+      "body-applicant": {
+        "displayName": "Applicant Body",
+        "purpose": "Applicant lead and field text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Table headers, thread label, stage rail."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Every figure: IDs, scores, timings, serial references."
+      },
+      "indic": {
+        "displayName": "Indic",
+        "purpose": "Hindi and Tamil stage headings and spoken digit words."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-rest",
+        "value": "0 1px 2px rgba(10,15,18,0.04), 0 3px 10px -6px rgba(10,15,18,0.1)",
+        "purpose": "Every console panel."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 2px 4px rgba(10,15,18,0.04), 0 12px 32px -14px rgba(10,15,18,0.18)",
+        "purpose": "Staff sign-in card."
+      },
+      {
+        "name": "top-lit-hairline",
+        "value": "inset 0 1px 0 rgba(255,255,255,0.03)",
+        "purpose": "Night inputs."
+      },
+      {
+        "name": "jade-glow",
+        "value": "inset 0 1px 0 rgba(255,255,255,0.35), 0 10px 24px -12px rgba(67,217,168,0.6)",
+        "purpose": "Jade primary action only."
+      },
+      {
+        "name": "window-drop",
+        "value": "0 28px 60px -24px rgba(0,0,0,0.85)",
+        "purpose": "Face oval; removed during flash."
+      },
+      {
+        "name": "focus-ring-night",
+        "value": "0 0 0 3px rgba(67,217,168,0.2)",
+        "purpose": "Night input focus."
+      },
+      {
+        "name": "focus-ring-console",
+        "value": "0 0 0 3px rgba(47,63,208,0.14)",
+        "purpose": "Console input focus."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-state",
+        "value": "0.15s ease-out",
+        "purpose": "Hover/selection colour, border and background transitions."
+      },
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Pop-ins (field tick, sample check), result mark and seal turn."
+      },
+      {
+        "name": "press",
+        "value": "transform 0.1s ease-out, translateY(1px)",
+        "purpose": "Button active press."
+      },
+      {
+        "name": "stage-ring",
+        "value": "linear, 1.7s neutral / 2.8s turn / 3.3s speak",
+        "purpose": "Live-check progress ring fill; static under reduced motion."
+      },
+      {
+        "name": "flash-key",
+        "value": "0.18s ease-out",
+        "purpose": "Flash chase-light width change."
+      },
+      {
+        "name": "seal-turn",
+        "value": "1.6s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Result guilloche rotates into place."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "two-col-collapse",
+        "value": "720px"
+      },
+      {
+        "name": "short-viewport",
+        "value": "max-height 760px"
+      },
+      {
+        "name": "phone-column",
+        "value": "440px"
+      },
+      {
+        "name": "console-container",
+        "value": "1440px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Applicant Primary Button",
+      "kind": "button",
+      "refersTo": "button-accent-big",
+      "description": "Full-width jade action at the end of each applicant step.",
+      "html": "<button class=\"ds-btn-jade\">Continue</button>",
+      "css": ".ds-btn-jade{font:600 16.5px/1 Geist,system-ui,sans-serif;min-height:54px;padding:0 22px;width:100%;border-radius:14px;border:1px solid #3ccf9e;color:#03150e;background:linear-gradient(180deg,#5fe3b8,#3ccf9e);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 24px -12px rgba(67,217,168,.6);cursor:pointer;transition:background .15s ease-out,transform .1s ease-out}.ds-btn-jade:hover{background:linear-gradient(180deg,#7ae9c4,#4ed8aa);border-color:#4ed8aa}.ds-btn-jade:active{transform:translateY(1px)}.ds-btn-jade:focus-visible{outline:2px solid #38cc9c;outline-offset:2px}.ds-btn-jade:disabled{background:#1a262c;border-color:#22313a;color:#7d8c88;box-shadow:none}"
+    },
+    {
+      "name": "Night Ghost Button",
+      "kind": "button",
+      "refersTo": "button-night-ghost",
+      "description": "Secondary and back actions on the night ground.",
+      "html": "<div style=\"background:#0a0f12;padding:16px\"><button class=\"ds-btn-ghost\">Back</button></div>",
+      "css": ".ds-btn-ghost{font:500 15px/1 Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #33454e;background:transparent;color:#eef3f1;cursor:pointer;transition:background .15s ease-out,border-color .15s ease-out}.ds-btn-ghost:hover{background:rgba(255,255,255,.05);border-color:#46606b}.ds-btn-ghost:focus-visible{outline:2px solid #38cc9c;outline-offset:2px}"
+    },
+    {
+      "name": "Console Primary Button",
+      "kind": "button",
+      "refersTo": "button-console-primary",
+      "description": "Ink-filled staff action.",
+      "html": "<button class=\"ds-btn-ink\">Approve</button>",
+      "css": ".ds-btn-ink{font:500 15px/1 Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:9px;border:1px solid #121719;background:#121719;color:#fff;cursor:pointer;transition:background .15s ease-out}.ds-btn-ink:hover{background:#243033;border-color:#243033}.ds-btn-ink:active{transform:translateY(1px)}.ds-btn-ink:focus-visible{outline:2px solid #2f3fd0;outline-offset:2px}"
+    },
+    {
+      "name": "Console Indigo Button",
+      "kind": "button",
+      "refersTo": "button-console-indigo",
+      "description": "Functional staff action such as re-capture.",
+      "html": "<button class=\"ds-btn-indigo\">Request re-capture</button>",
+      "css": ".ds-btn-indigo{font:500 15px/1 Geist,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:9px;border:1px solid #2f3fd0;background:#2f3fd0;color:#fff;cursor:pointer;transition:background .15s ease-out}.ds-btn-indigo:hover{background:#1f2b9e;border-color:#1f2b9e}.ds-btn-indigo:focus-visible{outline:2px solid #2f3fd0;outline-offset:2px}"
+    },
+    {
+      "name": "Night Field",
+      "kind": "input",
+      "refersTo": "input-night",
+      "description": "Applicant input with jade focus and a confirm tick.",
+      "html": "<div style=\"background:#0a0f12;padding:16px;display:flex;flex-direction:column;gap:6px\"><label class=\"ds-night-label\" for=\"ds-f\">Mobile number</label><input id=\"ds-f\" class=\"ds-night-field\" value=\"98765 43210\"></div>",
+      "css": ".ds-night-label{font:500 14px Geist,system-ui,sans-serif;color:#eef3f1}.ds-night-field{font:400 15.5px 'Geist Mono',ui-monospace,monospace;letter-spacing:.02em;min-height:52px;padding:0 14px;border-radius:12px;border:1px solid #33454e;background:#111a1e;color:#eef3f1;box-shadow:inset 0 1px 0 rgba(255,255,255,.03);outline:none;transition:border-color .15s ease-out,box-shadow .15s ease-out}.ds-night-field:hover{border-color:#46606b}.ds-night-field:focus{border-color:#38cc9c;box-shadow:0 0 0 3px rgba(67,217,168,.2)}"
+    },
+    {
+      "name": "Console Field",
+      "kind": "input",
+      "refersTo": "input-console",
+      "description": "Staff input with indigo focus ring.",
+      "html": "<input class=\"ds-field\" placeholder=\"Search sessions\">",
+      "css": ".ds-field{font:400 15px Geist,system-ui,sans-serif;min-height:44px;padding:0 12px;border-radius:9px;border:1px solid #cdd5d4;background:#fff;color:#121719;outline:none;transition:border-color .15s ease-out,box-shadow .15s ease-out}.ds-field::placeholder{color:#6c7775}.ds-field:hover{border-color:#b5c0bf}.ds-field:focus{border-color:#2f3fd0;box-shadow:0 0 0 3px rgba(47,63,208,.14)}"
+    },
+    {
+      "name": "Console Top Bar",
+      "kind": "nav",
+      "refersTo": "nav-console",
+      "description": "Night-ink bar with jade active nav.",
+      "html": "<nav class=\"ds-topbar\"><span class=\"ds-brand\">Veridion</span><a class=\"ds-nav ds-active\" href=\"#\">Queue</a><a class=\"ds-nav\" href=\"#\">Rings</a><a class=\"ds-nav\" href=\"#\">Lab</a></nav>",
+      "css": ".ds-topbar{display:flex;align-items:center;gap:4px;min-height:60px;padding:0 16px;background:#0a0f12;border-bottom:1px solid rgba(255,255,255,.06);font:500 14px Geist,system-ui,sans-serif}.ds-brand{color:#eef3f1;font-weight:600;font-size:17px;letter-spacing:-.015em;margin-right:20px}.ds-nav{color:#a9b6b2;text-decoration:none;padding:0 12px;min-height:36px;display:inline-flex;align-items:center;border-radius:8px;transition:color .15s ease-out,background .15s ease-out}.ds-nav:hover{color:#fff;background:rgba(255,255,255,.06)}.ds-nav.ds-active{color:#fff;background:rgba(67,217,168,.14)}.ds-nav:focus-visible{outline:2px solid #38cc9c;outline-offset:2px}"
+    },
+    {
+      "name": "Language Chip",
+      "kind": "chip",
+      "refersTo": "chip-language",
+      "description": "Pill toggle; selection is a jade edge on a jade tint.",
+      "html": "<div style=\"background:#0a0f12;padding:16px;display:flex;gap:8px\"><button class=\"ds-lang\" aria-pressed=\"true\">English</button><button class=\"ds-lang\" aria-pressed=\"false\" style=\"font-family:'Noto Sans Devanagari',sans-serif\">हिन्दी</button></div>",
+      "css": ".ds-lang{font:500 14px Geist,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #33454e;background:transparent;color:#c4cfcb;cursor:pointer;transition:background .15s ease-out,border-color .15s ease-out,color .15s ease-out}.ds-lang:hover{background:rgba(255,255,255,.05);color:#eef3f1}.ds-lang[aria-pressed=\"true\"]{background:rgba(67,217,168,.12);border-color:#38cc9c;color:#e9fff6}.ds-lang:focus-visible{outline:2px solid #38cc9c;outline-offset:2px}"
+    },
+    {
+      "name": "Decision Pill",
+      "kind": "chip",
+      "refersTo": "pill-approve",
+      "description": "Console decision tag: hue on its own tint with a dot.",
+      "html": "<span class=\"ds-pill ds-ok\">Approve</span> <span class=\"ds-pill ds-re\">Re-capture</span> <span class=\"ds-pill ds-call\">Live call</span> <span class=\"ds-pill ds-rej\">Reject</span>",
+      "css": ".ds-pill{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1.35 Geist,system-ui,sans-serif;padding:3px 10px 3px 8px;border-radius:999px;border:1px solid rgba(10,15,18,.06)}.ds-pill::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}.ds-ok{color:#1d7a46;background:#e6f3ec}.ds-re{color:#2f3fd0;background:#eceffd}.ds-call{color:#a35400;background:#fdf0e1}.ds-rej{color:#c4291c;background:#fbe9e7}"
+    },
+    {
+      "name": "Security Thread",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Four-segment windowed-thread progress for the applicant flow.",
+      "html": "<div style=\"background:#0a0f12;padding:16px\"><div class=\"ds-thread\"><i class=\"done\"></i><i class=\"now\"></i><i></i><i></i></div><p class=\"ds-thread-label\"><b>Step 2 of 4</b><span class=\"ds-sep\"></span>Your document</p></div>",
+      "css": ".ds-thread{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.ds-thread i{height:4px;border-radius:2px;background:#33454e}.ds-thread i.done{background:#38cc9c}.ds-thread i.now{height:6px;margin-top:-1px;background:linear-gradient(90deg,#38cc9c,#49b8e6);-webkit-mask-image:repeating-linear-gradient(90deg,#000 0 9px,transparent 9px 12px);mask-image:repeating-linear-gradient(90deg,#000 0 9px,transparent 9px 12px)}.ds-thread-label{margin:10px 0 0;display:flex;align-items:center;gap:8px;font:400 13px Geist,system-ui,sans-serif;color:#94a29e}.ds-thread-label b{font-weight:500;color:#c4cfcb}.ds-sep{width:3px;height:3px;border-radius:50%;background:currentColor}"
+    },
+    {
+      "name": "Sample Tile",
+      "kind": "card",
+      "refersTo": "sample-tile",
+      "description": "Selectable document tile using the check-and-edge grammar.",
+      "html": "<div style=\"background:#0a0f12;padding:16px\"><button class=\"ds-sample\" aria-pressed=\"true\"><span class=\"ds-img\"><span class=\"ds-check\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6L9 17l-5-5\"/></svg></span></span>Specimen PAN card</button></div>",
+      "css": ".ds-sample{font:400 13.5px Geist,system-ui,sans-serif;text-align:left;width:200px;border:1px solid #22313a;background:#111a1e;border-radius:16px;padding:8px;display:flex;flex-direction:column;gap:8px;color:#c4cfcb;cursor:pointer;transition:border-color .15s ease-out,box-shadow .15s ease-out}.ds-sample:hover{border-color:#46606b}.ds-sample[aria-pressed=\"true\"]{border-color:#38cc9c;box-shadow:inset 0 0 0 1px #38cc9c;color:#eef3f1}.ds-img{position:relative;display:block;aspect-ratio:16/10;border-radius:10px;background:#1a262c}.ds-check{position:absolute;top:6px;right:6px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#38cc9c;color:#03150e}.ds-sample:focus-visible{outline:2px solid #38cc9c;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Security Print at Night",
+    "overview": "Veridion has two surfaces that share one ink. Applicants walk through a security-printed banknote seen at night: a deep intaglio ground, fine guilloche line-work as the only texture, a single viridian security-thread accent, and a live check that works like a watermark window where the applicant's own face appears. Reviewers work in a light, cool-neutral console under a night-ink top bar, the same ink the applicants see, carrying the same jade mark for \"where you are now\".\n\nThe applicant world is calm, ceremonial and single-column (a 440px \"phone\" column even on desktop). Depth comes from layered flat planes and hairline borders, not blur or glass. The console is dense, quiet and functional: white panels on a pale grey-green page, soft ambient shadows, tabular numerals for every figure, and colour reserved for decisions.\n\nOne hard constraint shapes the whole applicant system: the live check floods the full screen with server-chosen colours, and nothing may tint or cover them. Everything on that stage is built from `currentColor` so it reads on any flash colour.",
+    "keyCharacteristics": [
+      "Two themes, one ink: applicant tokens are scoped to the night world; staff tokens live at the root.",
+      "One accent per world: jade on the night ground; indigo only for functional links, focus and re-capture in the console.",
+      "Guilloche rosettes are the only ornament, always masked, faint and decorative (`aria-hidden`).",
+      "Progress is a windowed security thread: four segments, the current one striped and shifting jade to teal.",
+      "Numbers are Geist Mono with tabular figures; references are set like banknote serials.",
+      "Hindi and Tamil are first-class, with their own font stack and looser leading."
+    ],
+    "rules": [
+      {
+        "name": "The One Thread Rule",
+        "body": "Each world has one accent. Jade owns the applicant world; teal exists only inside the current thread segment. Indigo owns function in the console and never crosses into the applicant flow.",
+        "section": "colors"
+      },
+      {
+        "name": "The Untinted Flash Rule",
+        "body": "During the flash stage the server's colour owns the full screen. No overlay, gradient, rosette or tinted surface may sit on it; every on-stage element (thread, rail, chips, buttons, digit box, oval border) is drawn in `currentColor`, and decoration is removed, not hidden behind opacity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figures-in-Mono Rule",
+        "body": "Every number a person reads or compares is Geist Mono with tabular figures. Prose stays in Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Tracking-on-Indic Rule",
+        "body": "Negative letter-spacing is Latin-only; Devanagari and Tamil get zero tracking and taller leading.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Glass Rule",
+        "body": "No backdrop blur or frosted panels in either world. Depth is planes and hairlines.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Check-and-Edge Rule",
+        "body": "Anything selectable on the night ground shows selection the same way: a jade edge (1px border plus 1px inset) and, on tiles, a jade check badge that pops in at the top right. No other selection treatment.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** scope applicant tokens to the night world and keep staff tokens at the root; the same component names restyle under the night scope.",
+      "**Do** draw every on-stage element in `currentColor` and remove rosettes, rings and shadows during the flash stage.",
+      "**Do** set every figure in Geist Mono with tabular numerals, and set references as serials.",
+      "**Do** keep guilloche faint (7.5% as a backdrop, 14% behind the face window, 50-55% inside seals), masked to a radial fade and `aria-hidden`.",
+      "**Do** keep 44px minimum targets and inline 2px-stroke icons on a 24 grid.",
+      "**Do** honour reduced motion: rings, seal turns, pop-ins and ticks go static."
+    ],
+    "donts": [
+      "**Don't** add a second accent to the applicant world, or use teal anywhere but the current thread segment.",
+      "**Don't** use indigo in the applicant flow or jade as a console button fill.",
+      "**Don't** tint, overlay or gradient the flash screen, or leave decoration on it.",
+      "**Don't** use backdrop blur or glass panels.",
+      "**Don't** apply negative tracking to Devanagari or Tamil.",
+      "**Don't** show selection with anything other than the jade check-and-edge."
+    ]
+  }
+}
