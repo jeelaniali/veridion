@@ -14,22 +14,19 @@ COPY frontend/ ./
 RUN npm run build
 
 # --------------------------------------------------------------------------- 2. model gate
-# Fails fast (in parallel with the slow pip stage) if the face models were not fetched.
+# Downloads the face/replay ONNX models during build if not present in the build context.
 FROM ${PYTHON_IMAGE} AS backend-src
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && rm -rf /var/lib/apt/lists/*
 COPY backend/ /src/backend/
-RUN set -e; cd /src/backend; missing=""; \
+RUN set -e; cd /src/backend/models; \
+    [ -s face_detection_yunet_2023mar.onnx ] || curl -sL -o face_detection_yunet_2023mar.onnx https://github.com/opencv/opencv_zoo/raw/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx; \
+    [ -s face_recognition_sface_2021dec.onnx ] || curl -sL -o face_recognition_sface_2021dec.onnx https://github.com/opencv/opencv_zoo/raw/main/models/face_recognition_sface/face_recognition_sface_2021dec.onnx; \
+    [ -s minifasnet_v2.onnx ] || curl -sL -o minifasnet_v2.onnx https://huggingface.co/garciafido/minifasnet-v2-anti-spoofing-onnx/resolve/main/minifasnet_v2.onnx; \
     for f in face_detection_yunet_2023mar.onnx face_recognition_sface_2021dec.onnx minifasnet_v2.onnx; do \
-      [ -s "models/$f" ] || missing="$missing $f"; \
+      [ -s "$f" ] || { echo "ERROR: failed to download $f" >&2; exit 1; }; \
     done; \
-    if [ -n "$missing" ]; then \
-      echo "" >&2; \
-      echo "ERROR: required model file(s) missing from backend/models/:$missing" >&2; \
-      echo "  Run deploy/fetch_models.sh (macOS/Linux/WSL) or deploy\\fetch_models.ps1 (Windows)" >&2; \
-      echo "  from the repo root, then rebuild." >&2; \
-      echo "" >&2; exit 1; \
-    fi; \
-    [ -f models/sidtd_field_forgery.json ] || echo "NOTE: models/sidtd_field_forgery.json not present (optional)."; \
-    ls -la models
+    [ -f sidtd_field_forgery.json ] || echo "NOTE: models/sidtd_field_forgery.json not present (optional)."; \
+    ls -la
 
 # --------------------------------------------------------------------------- 3. python deps
 FROM ${PYTHON_IMAGE} AS pydeps
@@ -92,4 +89,4 @@ VOLUME ["/app/backend/data"]
 HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
   CMD ["python", "-c", "import sys,urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=8).status == 200 else 1)"]
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
