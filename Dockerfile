@@ -40,8 +40,7 @@ COPY backend/requirements.txt /tmp/requirements.txt
 #  * rapidocr-onnxruntime pulls in the GUI opencv-python (needs libGL). Both wheels own the
 #    same cv2 package, so remove it and force-reinstall the headless build at the same version.
 # The pip cache mount only speeds up rebuilds; it is not part of the image.
-RUN --mount=type=cache,target=/root/.cache/pip \
-    grep -viE '^\s*(pytest|xgboost)' /tmp/requirements.txt > /tmp/req.txt \
+RUN grep -viE '^\s*(pytest|xgboost)' /tmp/requirements.txt > /tmp/req.txt \
  && XGB="$(grep -iE '^\s*xgboost' /tmp/requirements.txt | tr -d ' \r')" \
  && pip install -r /tmp/req.txt \
  && pip install --no-deps "${XGB:-xgboost}" \
@@ -83,7 +82,6 @@ RUN mkdir -p /app/backend/data /app/data/datasets \
 WORKDIR /app/backend
 USER veridion
 EXPOSE 8000
-VOLUME ["/app/backend/data"]
 
 # Startup trains the risk model and seeds the DB (a few seconds on CPU), hence start-period.
 HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 \
